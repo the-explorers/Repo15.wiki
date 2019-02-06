@@ -31,7 +31,7 @@ Observation from Lit. Survey|Requirements
 
 Sr.No.|Objectives
 -|-
-1|
+1|It should move on rope and can carry some payload.
 2|
 3|
 4|
