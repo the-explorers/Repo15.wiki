@@ -22,6 +22,45 @@ Where is this robot going to be used?|Establish objective|
 How much payload do you want it to carry?|Identify constraints|20-30gms.
 What is your budget?|Identify constraints|Not more than Rs. 4000.
 What should be the size of this robot?|Identify constraints|It should fit within 20cm * 20cm * 20cm.
-What should be the weight of this robot?|Identify constraints|
-What extra features do you want in the robot?|Establish functions|
-How do you want to control the robot?|Establish functions|
+What should be the weight of this robot?|Identify constraints|It should not weigh more than 3 kgs.
+What extra features do you want in the robot?|Establish functions|It should have brakes to avoid slipping.
+How do you want to control the robot?|Establish functions|It should be remotely controlled.
+
+Observation from Lit. Survey|Requirements
+-|-
+
+Sr.No.|Objectives
+-|-
+1|
+2|
+3|
+4|
+5|
+
+## Pair-wise comparison chart(PCC)
+Objectives|||||
+-|-|-|-|-
+
+## Prioritizing Objectives
+1.
+2.
+3.
+4.
+5.
+
+## Constraints
+1. It should be able to lift payload of at least 20gms.
+2. It should fit in 20cm * 20cm * 20cm dimensions.
+3. It should not weigh more than 3 kgs.  
+
+## PROBLEM DEFINITIONS
+***
+Problem Definition version 1.1
+***
+Problem Definition version 1.2
+***
+Problem Definition version 1.3
+
+
+
+ 
