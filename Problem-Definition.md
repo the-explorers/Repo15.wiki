@@ -43,12 +43,12 @@ Sr.No.|Design Objectives
 6|It should be stable over the rope.
 
 ## Pair-wise comparison chart(PCC)
-*Objectives*|*Stability*|*User Friendly*|*Affordability*|*Remotely Controlled*|
--|-|-|-|-|
-*Stability*|***|-|-|-|
-*User Friendly*|-|***|-|-|
-*Affordability*|-|-|***|-|
-*Remotely Controlled*|-|-|-|***|
+*Objectives*|*Stability*|*User Friendly*|*Affordability*|*Remotely Controlled*|*Score*
+-|-|-|-|-|-
+*Stability*|***|0|1|1|2
+*User Friendly*|0|***|1|1|2
+*Affordability*|0|0|***|0|0
+*Remotely Controlled*|0|0|1|***|1
 
 
 ## Prioritizing Objectives
@@ -59,9 +59,10 @@ Sr.No.|Design Objectives
 5.
 
 ## Constraints
-1. It should be able to lift payload of at least 20gms.
+1. It should be able to lift payload of at least 50gms.
 2. It should fit in 20cm * 20cm * 20cm dimensions.
-3. It should not weigh more than 3 kgs.  
+3. It should not cost more than Rs. 4000.
+3. It should not weigh more than 1.5 kgs.  
 
 ## PROBLEM DEFINITIONS
 ***
