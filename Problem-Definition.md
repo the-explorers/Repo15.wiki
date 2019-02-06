@@ -1,18 +1,9 @@
 # Problem Definition
 ## Need Statement
 There is a need of a smart machine which can move on rope and can carry some payload.
-## Designers
-**Sr. No.**|**Name**|**Roll no.** 
--|-|-
-1|Hrithik Kalal|1002
-2|Jinesh Nagda|1003
-3|Karthik M S|1008
-4|Kuljeet Singh|1020
 
 ## Client
 Ms. Madhu Asundi
-
-## User
 
 **Questions such as**|**This section helps the designer to**|**Answers**
 -|-|-
