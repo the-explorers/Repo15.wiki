@@ -24,6 +24,15 @@ What extra features do you want in the robot?|Establish functions|It should have
 
 Observation from Lit. Survey|Requirements
 -|-
+Price of prototype based on the products available in market for same purpose.|Not more than 4000 rupees.
+Based on the nature of the machine.|It should be controlled by remote.
+Who are going to use the machine.|User friendly.
+The machine should carry payload.|It should carry a min. payload of 30-50 gms.
+The machine moves on rope.|It should be stable enough.
+The machine machine may fall.|It should be rugged.
+
+
+ 
 
 
 Sr.No.|Design Objectives
