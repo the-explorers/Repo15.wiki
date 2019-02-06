@@ -22,7 +22,7 @@ Applications of robotics are found in various fields like medical, engineering, 
    8|7805 IC|A voltage regulator IC maintains the output voltage at a constant value|youtube
    9|Resistor Box|Control the specific value of current to flow through the circuit|youtube
    10|Toy servo SG90|The position sensor senses the position of the shaft from its definite position and feeds the information to the control circuit which controls the direction of rotation of the DC motor to get the required position|youtube
-    11|LED assorted color|When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons|youtube
-    12|vbgy|https://github.com/I-Division-2018-19even/Repo-17/wiki/Gathering-Pertinent-Information
+   11|LED assorted color|When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons|youtube
+   12|vbgy|https://github.com/I-Division-2018-19even/Repo-17/wiki/Gathering-Pertinent-Information
 
    
