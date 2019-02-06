@@ -5,6 +5,8 @@ There is a need of a smart machine which can move on rope and can carry some pay
 ## Client
 Ms. Madhu Asundi
 
+## QUestions asked to know the client requirements
+
 **Questions such as**|**This section helps the designer to**|**Answers**
 -|-|-
 What do you want the robot to do?|Establish objective|It should move on rope and can carry some payload.
