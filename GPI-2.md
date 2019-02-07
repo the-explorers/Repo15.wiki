@@ -11,4 +11,6 @@ The robot uses a pair of identical four bar mechanisms, with 180º phase shift. 
  Robot is capable of rope climbing in both horizontal and vertical direction
 ### Mechanism
 the robot has the ability to perform surveillance using a camera mounted on top of the robot. The quality of the transmitted video from the camera to the computer is clear and stable. Hence the developed robot is a good choice for surveillance purposes. In addition, it can be used to traverse floors of a building. It uses an IR sensor to sense strips attached at each floor. Once the strips are sensed, a dropping mechanism is activated in which a specific object is dropped to the targeted floor or location. The robot can work in automatic mode or manual through RF signals from an RF transmitter. Finally the robot is cost effective compared to many other developed robots for rope climbing.  
+
+references http://www.mecs-press.org/ijisa/ijisa-v5-n9/IJISA-V5-N9-1.pdf
  
