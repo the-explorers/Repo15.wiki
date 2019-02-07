@@ -65,11 +65,6 @@ Sr.No.|Design Objectives
 3. It should not cost more than Rs. 4000.
 4. It should not weigh more than 2 kgs. 
  
-## Functions
-1. 
-2. 
-3.
-4.
 
 ## PROBLEM DEFINITIONS
 ***
