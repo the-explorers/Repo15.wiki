@@ -4,7 +4,7 @@
 ***
 # Engineering Exploration
 ## Course Project on Rope Walking Robot
- **Done by Team 15 J Division 2018-19(Even Sem)**
+ **To be done by Team 15 J Division 2018-19(Even Sem)**
 
 
 ## Under the Guidance of
