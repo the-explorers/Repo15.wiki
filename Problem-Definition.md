@@ -18,7 +18,7 @@ What is your budget?|Identify constraints|Not more than Rs. 4000|
 What should be the size of this robot?|Identify constraints|It should fit within 20cm * 20cm * 20cm.|
 What should be the weight of this robot?|Identify constraints|It should not weigh more than 2 kgs.|
 Do you want wheel movement or legged movement for the robot?|Establish functions|Anything that is feasible.|
-Do you want slippage control over the rope?|Establish functions|Yes|
+Do you want slippage control over the rope?|Establish functions|It should not fall off the rope.|
 How do you want to control the robot?|Establish functions|It should be remotely controlled.|
 What extra features do you want in the robot?|Establish functions|It should have obstacle detection braking.|
 
@@ -69,9 +69,10 @@ Sr.No.|Design Objectives
 ## PROBLEM DEFINITIONS
 ***
 Problem Definition version 1.1
-
+The robot should move on rope with stability and should carry some payload. It should be easy to carry and should be user friendly. The robot should withstand extreme conditions and should be built within an affordable price limit. For easy access, it should be remotely controlled.
 ***
 Problem Definition version 1.2
+The robot should move on rope with stability and should be able to lift payload of at least 50 gms. It should be easy to carry i.e. it should fit within 20 * 20 * 20 cms dimensions and should not weigh more than 2 kgs. It should be user friendly. The robot should withstand extreme conditions and should not cost more than Rs. 4000. For easy access, it should be remotely controlled. 
 ***
 Problem Definition version 1.3
 
