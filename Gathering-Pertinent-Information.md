@@ -10,21 +10,23 @@ Applications of robotics are found in various fields like medical, engineering, 
 ## Existing solutions
 
 ## Components used in the product and their working principle
-   Sl.No|Components|Working Principle|Related Links
-   -|-|-|-
-   1|Arduino Mega 2560|The Arduino Mega board is a micro controller based on the ATmega328|https://www.theengineeringprojects.com/2018/06/introduction-to-arduino-mega-2560.html/
-   2|DC Motors(30rpm/60rpm)|Whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force|https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html
-   3|2 Channel Relay|Controlling circuits by a low-power signal or when several circuits must be controlled by one signal|https://sites.google.com/site/summerfuelrobots/arduino-sensor-tutorials/2-channel-relay-module
-   4|Potentiometer 10k|For a wire having uniform area of cross section and uniform composition,the potential drop is directly proportional to the length of wire.|https://www.quora.com/What-is-the-principle-of-potentiometer
-   5|Bread Board(440pts)|An array of conductive metal clips encased in a box made of white ABS plastic where each clip is insulated with another clips|https://www.engineersgarage.com/insight/how-breadboard-works
-   6|IR Sensor|Emits IR rays in order to sense some aspects of the surroundings|https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
-   7|Stepper Motor 28BYJ48|Unlike poles attract each other and like poles repel each other.| https://www.electricaltechnology.org/2016/12/stepper-motor-construction-types-and-modes-of-operation.html
-   8|Stepper motor driver ULN2003|Provides the necessary current and voltage to a Stepper Motor so that it has a smooth operation|https://www.electronicshub.org/stepper-motor-driver-circuit/
-   9|7805 IC|A voltage regulator IC maintains the output voltage at a constant value|https://electronicsforu.com/resources/learn-electronics/7805-ic-voltage-regulator
-   10|Resistor Box|Control the specific value of current to flow through the circuit|https://circuitglobe.com/resistance-box.html
-   11|Toy servo SG90|The position sensor senses the position of the shaft from its definite position and feeds the information to the control circuit which controls the direction of rotation of the DC motor to get the required position|https://www.elprocus.com/servo-motor/
-   12|LED assorted color|When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons|https://www.toppr.com/bytes/principles-of-led/
-   13|Jumper Wire|Current flows through a conductor when potential difference is applied|
+   Sl.No|Components|Image|Working Principle|Related Links
+   -|-|-|-|-
+   1|Arduino Mega 2560|![arduino](https://www.makerlab-electronics.com/my_uploads/2017/03/11061-04c-e1490088011520.jpg)|The Arduino Mega board is a micro controller based on the ATmega328|https://www.theengineeringprojects.com/2018/06/introduction-to-arduino-mega-2560.html/
+   2|DC Motors(30rpm/60rpm)|![dc motor](https://images-na.ssl-images-amazon.com/images/I/419viMKXWyL._SX385_.jpg)|Whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force|https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html
+   3|2 Channel Relay|![relay](https://images-na.ssl-images-amazon.com/images/I/51kDjIhGVvL._SX342_.jpg)|Controlling circuits by a low-power signal or when several circuits must be controlled by one signal|https://sites.google.com/site/summerfuelrobots/arduino-sensor-tutorials/2-channel-relay-module
+   4|Potentiometer 10k|![potentiometer](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhnyAFVj8EsEui6K58NIODLzC0_3CDiupL-jH7L4etrNcCmnTJ2w)|For a wire having uniform area of cross section and uniform composition,the potential drop is directly proportional to the length of wire.|https://www.quora.com/What-is-the-principle-of-potentiometer
+   5|Bread Board(440pts)|![breadboard](http://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Electronics-White-Breadboard.jpg/440px-Electronics-White-Breadboard.jpg)|An array of conductive metal clips encased in a box made of white ABS plastic where each clip is insulated with another clips|https://www.engineersgarage.com/insight/how-breadboard-works
+   6|IR Sensor|![ir sensor](https://4.imimg.com/data4/JE/MS/MY-1833510/arduino-ir-infrared-obstacle-avoidance-sensor-module-500x500.png)|Emits IR rays in order to sense some aspects of the surroundings|https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
+   7|Stepper Motor 28BYJ48|![stepper](https://images-na.ssl-images-amazon.com/images/I/61Q8kZ-ERZL._SX425_.jpg)|Unlike poles attract each other and like poles repel each other.| https://www.electricaltechnology.org/2016/12/stepper-motor-construction-types-and-modes-of-operation.html
+   8|Stepper motor driver ULN2003|![driver](https://www.electan.com/images/thumbnails/1256984786.jpg.thumb_400x300.jpg)|Provides the necessary current and voltage to a Stepper Motor so that it has a smooth operation|https://www.electronicshub.org/stepper-motor-driver-circuit/
+   9|7805 IC|![ic](https://images-eu.ssl-images-amazon.com/images/I/419SxKpHoVL._SX342_QL70_.jpg)|A voltage regulator IC maintains the output voltage at a constant value|https://electronicsforu.com/resources/learn-electronics/7805-ic-voltage-regulator
+   10|Resistor Box|![resistor](https://5.imimg.com/data5/FN/KR/MY-9350262/10-k-ohm-resistor-1-4-watt-100-pack-500x500.jpg)|Control the specific value of current to flow through the circuit|https://circuitglobe.com/resistance-box.html
+   11|Toy servo SG90|![servo](https://i.ebayimg.com/images/g/X54AAOSwSj1ZhXlw/s-l300.jpg)|The position sensor senses the position of the shaft from its definite position and feeds the information to the control circuit which controls the direction of rotation of the DC motor to get the required position|https://www.elprocus.com/servo-motor/
+   12|LED assorted color|![leds](https://m.media-amazon.com/images/S/aplus-seller-content-images-us-east-1/ATVPDKIKX0DER/A2WIZBA4LZM5RA/cb98553a-1cf6-4bf9-8417-252427302b1c._CR0,0,1455,1455_PT0_SX300__.jpg)|When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons|https://www.toppr.com/bytes/principles-of-led/
+   13|Jumper Wire|![jumper wire](https://images-na.ssl-images-amazon.com/images/I/816-FhWxCnL._SX425_.jpg)|Current flows through a conductor when potential difference is applied|
+
+
   
 
    
