@@ -12,17 +12,19 @@ Applications of robotics are found in various fields like medical, engineering, 
 ## Components used in the product and their working principle
    Sl.No|Components|Working Principle|Related Links
    -|-|-|-
-   1|Arduino Mega 2560|The Arduino Mega board is a micro controller based on the ATmega328|youtube
-   2|DC Motors(30rpm/60rpm)|Whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force|youtube
-   3|2 Channel Relay|Controlling circuits by a low-power signal or when several circuits must be controlled by one signal|youtube
-   4|Potentiometer 10k|For a wire having uniform area of cross section and uniform composition,the potential drop is directly proportional to the length of wire.|youtube
-   5|Bread Board(440pts)|An array of conductive metal clips encased in a box made of white ABS plastic where each clip is insulated with another clips|Youtube
-   6|IR Sensor|Emits IR rays in order to sense some aspects of the surroundings|youtube
-   7|Stepper motor 28BYJ48|Provides the necessary current and voltage to a Stepper Motor so that it has a smooth operation|youtube
-   8|7805 IC|A voltage regulator IC maintains the output voltage at a constant value|youtube
-   9|Resistor Box|Control the specific value of current to flow through the circuit|youtube
-   10|Toy servo SG90|The position sensor senses the position of the shaft from its definite position and feeds the information to the control circuit which controls the direction of rotation of the DC motor to get the required position|youtube
-   11|LED assorted color|When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons|youtube
-   12|vbgy|
+   1|Arduino Mega 2560|The Arduino Mega board is a micro controller based on the ATmega328|https://www.edgefx.in/arduino-mega-board-tutorial-and-its-applications/
+   2|DC Motors(30rpm/60rpm)|Whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force|https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html
+   3|2 Channel Relay|Controlling circuits by a low-power signal or when several circuits must be controlled by one signal|https://sites.google.com/site/summerfuelrobots/arduino-sensor-tutorials/2-channel-relay-module
+   4|Potentiometer 10k|For a wire having uniform area of cross section and uniform composition,the potential drop is directly proportional to the length of wire.|https://www.quora.com/What-is-the-principle-of-potentiometer
+   5|Bread Board(440pts)|An array of conductive metal clips encased in a box made of white ABS plastic where each clip is insulated with another clips|https://www.engineersgarage.com/insight/how-breadboard-works
+   6|IR Sensor|Emits IR rays in order to sense some aspects of the surroundings|https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
+   7|Stepper Motor 28BYJ48|Unlike poles attract each other and like poles repel each other.| https://www.electricaltechnology.org/2016/12/stepper-motor-construction-types-and-modes-of-operation.html
+   8|Stepper motor driver ULN2003|Provides the necessary current and voltage to a Stepper Motor so that it has a smooth operation|https://www.electronicshub.org/stepper-motor-driver-circuit/
+   9|7805 IC|A voltage regulator IC maintains the output voltage at a constant value|https://electronicsforu.com/resources/learn-electronics/7805-ic-voltage-regulator
+   10|Resistor Box|Control the specific value of current to flow through the circuit|https://circuitglobe.com/resistance-box.html
+   11|Toy servo SG90|The position sensor senses the position of the shaft from its definite position and feeds the information to the control circuit which controls the direction of rotation of the DC motor to get the required position|https://www.elprocus.com/servo-motor/
+   12|LED assorted color|When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons|https://www.toppr.com/bytes/principles-of-led/
+   13|Jumper Wire|Current flows through a conductor when potential difference is applied|
+  
 
    
