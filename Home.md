@@ -3,9 +3,13 @@
 
 ***
 # Engineering Exploration
+## Course Project on Rope Walking Robot
+ **Done by Team 15 J Division 2018-19(Even Sem)**
 
-## Team Details:
-## Team number- 15
+
+## Under the Guidance of
+### Ms. Madhu Asundi
+
 
 ## Team Members
 *Sl no.*|***Name***|Roll no.
@@ -15,9 +19,8 @@
 3|Karthik M S|1008
 4|Kuljeet Singh|1020
 
-## Team Mentor- Ms. Madhu Asundi
 
 ***
-## Need Statement: Rope Walking Robot
-There is a need of a smart machine which can move on rope and can carry some payload.
+## Need Statement: 
+**There is a need of a smart machine which can move on rope and can carry some payload.**
 
