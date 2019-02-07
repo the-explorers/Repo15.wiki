@@ -16,7 +16,7 @@ Do you want any specific customizations for the design?|Establish objective|It s
 How much payload do you want it to carry?|Identify constraints|30-50 gms|
 What is your budget?|Identify constraints|Not more than Rs. 4000|
 What should be the size of this robot?|Identify constraints|It should fit within 20cm * 20cm * 20cm.|
-What should be the weight of this robot?|Identify constraints|It should not weigh more than 1.5 kgs.|
+What should be the weight of this robot?|Identify constraints|It should not weigh more than 2 kgs.|
 Do you want wheel movement or legged movement for the robot?|Establish functions|Anything that is feasible.|
 Do you want slippage control over the rope?|Establish functions|Yes|
 How do you want to control the robot?|Establish functions|It should be remotely controlled.|
@@ -37,38 +37,44 @@ The machine machine may fall.|It should be rugged.
 
 Sr.No.|Design Objectives
 -|-
-1|The robot should move on rope and can carry some payload.
-2|It should be user friendly and and not suitable for people below 15 years.
-3|It should be rugged enough to withstand extreme atmospheric conditions.
-4|The robot should have easy to carry handles.
-5|It should be remotely controlled.
-6|It should be stable over the rope.
+1|The robot should move on rope with stability and should carry some payload.
+2|It should be user friendly and should have easy to carry handles.
+3|It should be affordable and rugged enough to withstand extreme atmospheric conditions.
+4|It should be remotely controlled.
+
 
 ## Pair-wise comparison chart(PCC)
 *Objectives*|*Stability*|*User Friendly*|*Affordability*|*Remotely Controlled*|*Score*
 -|-|-|-|-|-
-*Stability*|***|0|1|1|2
+*Stability*|***|1|1|1|3
 *User Friendly*|0|***|1|1|2
 *Affordability*|0|0|***|0|0
 *Remotely Controlled*|0|0|1|***|1
 
 
 ## Prioritizing Objectives
-1.
-2.
-3.
-4.
-5.
+1. Stability.
+2. User friendly.
+3. Affordable and rugged.
+4. Remotely controlled.
+
 
 ## Constraints
 1. It should be able to lift payload of at least 50gms.
 2. It should fit in 20cm * 20cm * 20cm dimensions.
 3. It should not cost more than Rs. 4000.
-3. It should not weigh more than 1.5 kgs.  
+4. It should not weigh more than 2 kgs. 
+ 
+## Functions
+1. 
+2. 
+3.
+4.
 
 ## PROBLEM DEFINITIONS
 ***
 Problem Definition version 1.1
+
 ***
 Problem Definition version 1.2
 ***
