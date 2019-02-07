@@ -7,30 +7,30 @@ There is a need of a smart machine which can move on rope and can carry some pay
 
 Applications of robotics are found in various fields like medical, engineering, inspection, automation and military. Domain-based robots have various objectives and tasks to perform. For example, military based robots are designed to perform critical tasks on or off the battlefield. Military men used to use ropes to move from one mountain terrain to another carrying payload with them. This was dangerous as well as difficult to travel for longer distances. A robot was developed to solve this problem which has four wheels [1]. The wheels have to be fixed to a rope which allows the robot to move on it.
 
-## Existing solutions
-### 1.Mini Rope Walking Robot.
-  The robot works on to and fro motion . It uses arduino nano & some toy servos. It  is easy to make and portable.
-It is not stable . It is not able to  carry any payload
+## (iii)Mini Rope Walking Robot
+### Mechanism
 
-Components Used
+### Components Used
 1. Three Toy Servos.
 2. Arduino Nano.
 3. Connecting Wires.
 4. Battery.
 
 [Video of this model.](https://www.youtube.com/watch?v=cXpUtTX2Yvg)
-### 2.Robot movement based on pulleys.
+
+## (iv)Robot movement based on pulleys.
+### Mechanism
 The robot moves on pulleys. The robot senses the hand of the user and starts moving in the opposite direction .
 The robot is rugged. The robot is not stable enough to carry the payload and move on the rope.
 It uses arduino , wheels, DC motors, IR sensor, battery.
-
-Components Used
+### Components Used
 1. Arduino.
 2. Two DC motors.
 3. Two Wheels.
 4. IR sensor.
 
 [Video of this model.](https://www.youtube.com/watch?v=2_zgnF4Ib2Y)
+
 ## Components used in the product and their working principle
    Sl.No|Components|Image|Working Principle|Related Links
    -|-|-|-|-
