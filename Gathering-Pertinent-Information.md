@@ -22,11 +22,11 @@ The robot uses a pair of identical four bar mechanisms, with 180º phase shift. 
  
 ## (ii)Rope Climbing Robot with Surveillance Capability 
 ### Introduction
-In the past different engineers and researcher developed robots capable of climbing for various purposes.This developed  
-Robot is capable of rope climbing in both horizontal and vertical direction
+In the past, different engineers and researchers developed robots capable of climbing for various purposes.These developed  
+robots were capable of climbing the rope in both horizontal and vertical directions.
 ### Mechanism
 The robot has the ability to perform surveillance using a camera mounted on top of the robot. The quality of the   
-Transmitted video from the camera to the computer is clear and stable. Hence the developed robot is a good choice for surveillance purposes. In addition, it can be used to traverse floors of a building. It uses an IR sensor to sense strips attached at each floor. Once the strips are sensed, a dropping mechanism is activated in which a specific object is dropped to the targeted floor or location. The robot can work in automatic mode or manual through RF signals from an RF transmitter. Finally the robot is cost effective compared to many other developed robots for rope climbing. 
+Transmitted video from the camera to the computer is clear and stable. Hence the developed robot is a good choice for surveillance purposes. In addition, it can be used to traverse floors of a building. It uses an IR sensor to sense strips attached at each floor. Once the strips are sensed, a dropping mechanism is activated in which a specific object is dropped to the targeted floor or location. The robot can work in automatic mode or manual through RF signals from an RF transmitter. But this robot is not so cost effective as it requires use of expensive HD cameras, and other sensors. 
 ### Components
 1.Micro Controller  
 2.DC Motor dropping   
@@ -38,7 +38,10 @@ Transmitted video from the camera to the computer is clear and stable. Hence the
 References http://www.mecs-press.org/ijisa/ijisa-v5-n9/IJISA-V5-N9-1.pdf
  
 ## (iii)Mini Rope Walking Robot
+This is a very basic model of rope walking bot which can be made in very less time and is highly cost effective. It basically just consists of toy servo motors, arduino, some wires for connection and a material for body. The major drawbacks of this model are it it highly unstable, and cannot carry any payload. The model is not at all rugged and sturdy.
+
 ### Mechanism
+The mechanism is very simple. The front loop is pushed forward using a toy servo motor. Next, the middle servo motor closes both the ends together and then finally the third servo motor attached to the second loop is pulled ahead moving the entire assembly forward.
 
 ### Components Used
 1. Three Toy Servos.
