@@ -12,7 +12,7 @@ Applications of robotics are found in various fields like medical, engineering, 
 ## Components used in the product and their working principle
    Sl.No|Components|Working Principle|Related Links
    -|-|-|-
-   1|Arduino Mega 2560|The Arduino Mega board is a micro controller based on the ATmega328|https://www.edgefx.in/arduino-mega-board-tutorial-and-its-applications/
+   1|Arduino Mega 2560|The Arduino Mega board is a micro controller based on the ATmega328|https://www.theengineeringprojects.com/2018/06/introduction-to-arduino-mega-2560.html/
    2|DC Motors(30rpm/60rpm)|Whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force|https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html
    3|2 Channel Relay|Controlling circuits by a low-power signal or when several circuits must be controlled by one signal|https://sites.google.com/site/summerfuelrobots/arduino-sensor-tutorials/2-channel-relay-module
    4|Potentiometer 10k|For a wire having uniform area of cross section and uniform composition,the potential drop is directly proportional to the length of wire.|https://www.quora.com/What-is-the-principle-of-potentiometer
