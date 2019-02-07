@@ -13,7 +13,7 @@ What do you want the robot to do?|Establish objective|It should move on rope and
 Who is going to use this robot?|Establish objective|People of age above 15.
 Where is this robot going to be used?|Establish objective|Probably at high altitudes.
 Do you want any specific customizations for the design?|Establish objective|It should have easy to carry handles and should be rugged|
-How much payload do you want it to carry?|Identify constraints|30-50 gms|
+How much payload do you want it to carry?|Identify constraints|At least 30 gms|
 What is your budget?|Identify constraints|Not more than Rs. 4000|
 What should be the size of this robot?|Identify constraints|It should fit within 20cm * 20cm * 20cm.|
 What should be the weight of this robot?|Identify constraints|It should not weigh more than 2 kgs.|
@@ -68,14 +68,15 @@ Sr.No.|Design Objectives
 
 ## PROBLEM DEFINITIONS
 ***
-Problem Definition version 1.1
+### Problem Definition version 1.1
+
 The robot should move on rope with stability and should carry some payload. It should be easy to carry and should be user friendly. The robot should withstand extreme conditions and should be built within an affordable price limit. For easy access, it should be remotely controlled.
 ***
-Problem Definition version 1.2
-The robot should move on rope with stability and should be able to lift payload of at least 50 gms. It should be easy to carry i.e. it should fit within 20 * 20 * 20 cms dimensions and should not weigh more than 2 kgs. It should be user friendly. The robot should withstand extreme conditions and should not cost more than Rs. 4000. For easy access, it should be remotely controlled. 
+### Problem Definition version 1.2
+
+The robot should move on rope with stability and should be able to lift payload of at least 30 gms. It should be easy to carry i.e. it should fit within 20 * 20 * 20 cms dimensions and should not weigh more than 2 kgs. It should be user friendly. The robot should withstand extreme conditions and should not cost more than Rs. 4000. For easy access, it should be remotely controlled. 
 ***
-Problem Definition version 1.3
-
-
+### Problem Definition version 1.3
+The robot should move on rope with stability and should be able to lift payload of at least 30 gms. It should not fall off the rope. It should be easy to carry i.e. it should fit within 20 * 20 * 20 cms dimensions and should not weigh more than 2 kgs. It should be user friendly. The robot should withstand extreme conditions and should not cost more than Rs. 4000. For easy access, it should be remotely controlled. It should detect any obstacle in its way and stop.
 
  
