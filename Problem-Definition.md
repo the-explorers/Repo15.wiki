@@ -9,36 +9,35 @@ Ms. Madhu Asundi
 
 **Questions such as**|**This section helps the designer to**|**Answers**
 -|-|-
-What do you want the robot to do?|Establish objective|It should move on rope and can carry some payload.
-Who is going to use this robot?|Establish objective|People of age above 15.
-Where is this robot going to be used?|Establish objective|Probably at high altitudes.
-Do you want any specific customizations for the design?|Establish objective|It should have easy to carry handles and should be rugged|
+What do you want the robot to do?|Establish objective|The robot should move on a rope and should be able to carry some payload from one point to another and should be stable.
+People of what age are going to use this robot?|Establish objective|Definitely people of age above 15.
+Do you want any specific customizations for the design?|Establish objective|Yes. The robot should have 'easy to carry' handles and should be rugged|
 How much payload do you want it to carry?|Identify constraints|At least 30 gms|
+How much distance do you want the robot to cover|Establish constraints|The rope is 5 meters long
 What is your budget?|Identify constraints|Not more than Rs. 4000|
-What should be the size of this robot?|Identify constraints|It should fit within 20cm * 20cm * 20cm.|
-What should be the weight of this robot?|Identify constraints|It should not weigh more than 2 kgs.|
-Do you want wheel movement or legged movement for the robot?|Establish functions|Anything that is feasible.|
-Do you want slippage control over the rope?|Establish functions|It should not fall off the rope.|
+What should be the size of this robot?|Identify constraints|It should fit within a box of size 20cm x 20cm x 20cm.|
+What should be the weight of this robot?|Identify constraints|It should not weigh more than 1.5 kgs.|
+Do you want wheel movement or legged movement for the robot?|Establish functions|Anything that is feasible and within the budget.|
+Do you want slippage control of the legs/wheels over the rope?|Establish functions|It should not fall off the rope and the payload should be safe.|
 How do you want to control the robot?|Establish functions|It should be remotely controlled.|
-What extra features do you want in the robot?|Establish functions|It should have obstacle detection braking.|
+Do you want two way motion or just one way motion over the rope|Establish functions|It should move to and fro on the rope.
+What extra features do you want in the robot?|Establish functions|It should stop if any obstacle comes in front of it. Also it should last at least 2 hrs per charge|
 
 Observation from Lit. Survey|Requirements
 -|-
-Price of prototype should be kept in mind based on the products available in market for same purpose.|Price should not be more than 4000 rupees.
-Robot should be able to walk back and forth.|It should be controlled by remote.
-The robot should carry a payload.|It should carry a min. payload of 30gms.
-The robot should move on rope.|It should be stable enough.
-The robot may fall off the rope.|It should have some measures to avoid falling.
+Price of prototype should be kept in mind.|Price should not be more than 4000 rupees.
+The robot should be able to walk back and forth.|It should have two way motion over the rope.
+The robot should carry a payload.|The robot should be well balanced and stable enough and it should carry a minimum payload of 30 gms.
+The robot may fall off the rope.|It should have some measures to avoid falling and keeping the payload safe.
+The robot should cover a distance with the payload and should last long|It should move over 5 meters and should last for 2hrs|
 
-
- 
 
 
 Sr.No.|Design Objectives
 -|-
 1|The robot should move on rope with stability and should carry some payload.
-2|It should be user friendly and should have easy to carry handles.
-3|It should be affordable and rugged enough to withstand extreme atmospheric conditions.
+2|It should be user friendly and should have 'easy to carry handles'.
+3|It should be rugged enough to keep the payload safe from falling.
 4|It should be remotely controlled.
 
 
