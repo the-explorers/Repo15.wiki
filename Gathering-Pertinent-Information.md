@@ -23,6 +23,7 @@ Components Used
 The robot moves on pulleys. The robot senses the hand of the user and starts moving in the opposite direction .
 The robot is rugged. The robot is not stable enough to carry the payload and move on the rope.
 It uses arduino , wheels, DC motors, IR sensor, battery.
+
 Components Used
 1. Arduino.
 2. Two DC motors.
