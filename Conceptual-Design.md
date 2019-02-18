@@ -29,10 +29,25 @@ USER INTERACTION|SYSTEM BEHAVIOUR
 ***
 FUNCTIONS|MEANS OF ACHIEVING 1|MEANS OF ACHIEVING 2|MEANS OF ACHIEVING 3|MEANS OF ACHIEVING 4
 -|-|-|-|-
-PLACING THE PAYLOAD|1|2|3|4
-MOVEMENT|1|2|3|4
-OBSTACLE DETECTION|1|2|3|4
-FUNCTION 4|1|2|3|4
+MOVEMENT|Four bar mechanism|Wheel based mechanism|Piston based mechanism|Chain mechanism
+Carrying the payload|Hand gripper|Hook|Platform with vertical movement|
+Notification on obstacle sensing|Buzzer|Led light|Message to the user|
+Obstacle sensing|IR sensor|Ultrasonic sensor||
+Controlling|Mobile|Laptop|Tablet|Remote
+Power input|Battery|DC adapter|Solar cell powered|
+
 ## CONCEPTUAL DESIGNS
+
+### Design 1:![new doc 2019-02-18 23 52 37_1](https://user-images.githubusercontent.com/47087402/52970725-edfa4600-33da-11e9-8a60-8c16320ebf82.jpg)
+Wheel motion
+
+### Design 2:![new doc 2019-02-18 23 52 37_2](https://user-images.githubusercontent.com/47087402/52970730-f2266380-33da-11e9-85e1-8ca86aac19c9.jpg)
+Four bar mechanism
+
+### Design 3:![new doc 2019-02-18 23 52 37_3](https://user-images.githubusercontent.com/47087402/52970737-f5b9ea80-33da-11e9-96f7-50e541242793.jpg)
+Chain Mechanism
+
+### Design 4: ![new doc 2019-02-18 23 52 37_4](https://user-images.githubusercontent.com/47087402/52970751-fbafcb80-33da-11e9-9637-81182285f15e.jpg)
+Piston mechanism
 ***
 
