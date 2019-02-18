@@ -6,7 +6,6 @@ The robot should move on rope with stability and should be able to lift payload 
 ***
 
 ## USER INTERACTION AND SYSTEM BEHAVIOUR
-***
 
 USER INTERACTION|SYSTEM BEHAVIOUR
 -|-
@@ -15,6 +14,8 @@ USER INTERACTION|SYSTEM BEHAVIOUR
 1|2
 1|2
 1|2
+***
+
 
 ## BLACK BOX
 ***
