@@ -9,7 +9,21 @@ The robot should move on rope with stability and should be able to lift payload 
 ***
 
 ## GLASS BOX
+
+
+
 ***
+
+## USER INTERACTION TABLE
+User Input|System Behaviour
+-|-
+1 Turn on the robot(via remote control)|- 
+2 Place the payload on pickup location|3 Pickup the payload
+-|4 Store the payload
+5 Input the desired movement direction(via remote control)|6 Start the movement in input direction
+7 Place obstacle in the way|8 Apply emergency brakes along with notification
+-|9 Drop the payload
+10 Collect payload|-
 
 ## FUNCTION TREE
 ***
